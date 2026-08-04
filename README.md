@@ -1,3 +1,4 @@
+![Terraform CI](https://github.com/f-karamizadeh/ce-lab-terraform-cicd-pipeline/actions/workflows/ci.yml/badge.svg)
 # Lab M5.02 - Terraform CI/CD Pipeline
  Author: Faramarz Karamizadeh
 ## Architecture
